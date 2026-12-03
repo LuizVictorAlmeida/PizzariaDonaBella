@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizzaria Dona Bella — Forno Quente &amp; Massa Artesanal | Rua Santa Cruz, 1945</title>
+  <meta
+    name="description"
+    content="Pizzaria Dona Bella na Rua Santa Cruz, 1945 — Vila Mariana. Pizzas salgadas, especiais e doces bem recheadas. Monte sua pizza meio a meio e peça direto sem taxa de app!"
+  />
+  <meta name="theme-color" content="#b83227" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <span class="brand-crest" aria-hidden="true">DB</span>
+        <span class="brand-copy">
+          <strong>Dona Bella</strong>
+          <small>Pizzaria · Vila Mariana</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#montador">Montar Meio a Meio</a>
+        <a href="#sabores">Sabores Clássicos</a>
+        <a href="#local">Rua Santa Cruz, 1945</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#montador" class="btn btn-primary btn-sm">Pedir Pizza</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#montador">Montar Pizza Meio a Meio</a>
+        <a href="#sabores">Cardápio de Sabores</a>
+        <a href="#local">Localização &amp; Telefone</a>
+        <a href="#montador" class="btn btn-primary">Montar Meu Pedido Agora</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill-tag">Tradição na Rua Santa Cruz, 1945 · Vila Mariana</span>
+          <h1 class="hero-title">
+            Massa leve, borda crocante e <em>recheio farto</em> em cada fatia.
+          </h1>
+          <p class="hero-lead">
+            Aquele cheiro irresistível de pizza saindo quente do forno na sua noite. Monte sua
+            pizza inteira ou meio a meio aqui mesmo e envie direto no WhatsApp — mais rápido e sem
+            intermediários.
+          </p>
+          <div class="hero-actions">
+            <a href="#montador" class="btn btn-primary">Montar Minha Pizza</a>
+            <a href="tel:+551150614779" class="btn btn-outline">Ligar (11) 5061-4779</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>Meio a Meio</strong><span>Combine 2 sabores favoritos</span></div>
+            <div><strong>Borda Recheada</strong><span>Catupiry ou Cheddar cremoso</span></div>
+            <div><strong>Entrega Rápida</strong><span>Vila Mariana &amp; região</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="pizza-frame">
+            <img src="img/hero-pizza.jpg" alt="Pizza artesanal quentinha com queijo derretido na Pizzaria Dona Bella" width="1400" height="933" fetchpriority="high" />
+            <figcaption>Forno quente toda noite · Salgadas, Especiais &amp; Doces</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Half & Half Pizza Builder (Design Spell) -->
+    <section class="section builder-section" id="montador">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Pedido Direto Sem Taxa de App</p>
+            <h2 class="section-title">Monte sua pizza <em>meio a meio</em> em segundos.</h2>
+          </div>
+          <p class="section-desc">
+            Escolha o tamanho, os sabores e a borda. O resumo fica pronto para enviar no WhatsApp e
+            confirmar o valor na hora.
+          </p>
+        </div>
+
+        <div class="builder-grid">
+          <div class="builder-controls">
+            <div class="control-block">
+              <label class="block-label">1. Tamanho &amp; Formato</label>
+              <div class="chip-row" id="sizeGroup">
+                <button type="button" class="chip is-active" data-val="Grande (8 fatias)">Grande (8 fatias)</button>
+                <button type="button" class="chip" data-val="Broto (4 fatias)">Broto (4 fatias)</button>
+              </div>
+              <div class="chip-row" id="splitGroup" style="margin-top: 10px;">
+                <button type="button" class="chip is-active" data-split="meio">Meio a Meio (2 sabores)</button>
+                <button type="button" class="chip" data-split="inteira">Inteira (1 sabor)</button>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <label class="block-label" for="flavor1">2. Primeiro Sabor</label>
+              <select id="flavor1">
+                <option value="Calabresa Artesanal com Cebola">Calabresa Artesanal com Cebola</option>
+                <option value="Margherita Tradicional">Margherita Tradicional (Mussarela, Tomate &amp; Manjericão)</option>
+                <option value="Frango com Catupiry Original">Frango com Catupiry Original</option>
+                <option value="Portuguesa Completa">Portuguesa Completa</option>
+                <option value="Quatro Queijos Especial">Quatro Queijos Especial</option>
+                <option value="Mussarela com Azeitonas">Mussarela com Azeitonas</option>
+                <option value="Pepperoni Crocante">Pepperoni Crocante</option>
+                <option value="Toscana (Calabresa Moída + Mussarela)">Toscana (Calabresa Moída + Mussarela)</option>
+                <option value="Chocolate ao Leite com Morango (Doce)">Chocolate ao Leite com Morango (Doce)</option>
+              </select>
+            </div>
+
+            <div class="control-block" id="flavor2Block">
+              <label class="block-label" for="flavor2">3. Segundo Sabor (Outra Metade)</label>
+              <select id="flavor2">
+                <option value="Margherita Tradicional">Margherita Tradicional (Mussarela, Tomate &amp; Manjericão)</option>
+                <option value="Calabresa Artesanal com Cebola">Calabresa Artesanal com Cebola</option>
+                <option value="Frango com Catupiry Original" selected>Frango com Catupiry Original</option>
+                <option value="Portuguesa Completa">Portuguesa Completa</option>
+                <option value="Quatro Queijos Especial">Quatro Queijos Especial</option>
+                <option value="Mussarela com Azeitonas">Mussarela com Azeitonas</option>
+                <option value="Pepperoni Crocante">Pepperoni Crocante</option>
+                <option value="Toscana (Calabresa Moída + Mussarela)">Toscana (Calabresa Moída + Mussarela)</option>
+              </select>
+            </div>
+
+            <div class="control-block">
+              <label class="block-label">4. Borda</label>
+              <div class="chip-row" id="crustGroup">
+                <button type="button" class="chip is-active" data-val="Tradicional">Tradicional</button>
+                <button type="button" class="chip" data-val="Recheada de Catupiry">Catupiry</button>
+                <button type="button" class="chip" data-val="Recheada de Cheddar">Cheddar</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="builder-summary">
+            <span class="eyebrow">Resumo da Sua Pizza</span>
+            <h3 id="summaryHeadline">Pizza Grande · Meio a Meio</h3>
+
+            <ul class="summary-list" id="summaryList">
+              <li><strong>Metade 1:</strong> <span id="sumF1">Calabresa Artesanal com Cebola</span></li>
+              <li id="sumF2Row"><strong>Metade 2:</strong> <span id="sumF2">Frango com Catupiry Original</span></li>
+              <li><strong>Borda:</strong> <span id="sumCrust">Tradicional</span></li>
+            </ul>
+
+            <div class="summary-fields">
+              <input type="text" id="pizzaName" placeholder="Seu nome (ex.: Marina)" />
+              <select id="pizzaMode">
+                <option value="Entrega (Delivery Vila Mariana / Santa Cruz)">Entrega (Delivery)</option>
+                <option value="Retirada no Balcão (Rua Santa Cruz, 1945)">Retirada no Balcão</option>
+              </select>
+              <input type="text" id="pizzaDrink" placeholder="Quer incluir bebida ou pizza broto doce? (opcional)" />
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full" id="orderPizzaBtn">
+              Enviar Pedido no WhatsApp
+            </button>
+            <p class="summary-note">Atendimento rápido · Também aceitamos pedidos pelo telefone (11) 5061-4779.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Flavors Gallery -->
+    <section class="section flavors-section" id="sabores">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Queridinhas do Bairro</p>
+            <h2 class="section-title">Sabores que fazem sucesso <em>toda semana</em>.</h2>
+          </div>
+          <p class="section-desc">
+            Ingredientes frescos, molho de tomate temperado na casa e queijo derretendo de ponta a ponta.
+          </p>
+        </div>
+
+        <div class="flavor-grid">
+          <article class="flavor-card">
+            <img src="img/pizza-calabresa.jpg" alt="Pizza de Calabresa e Pepperoni assada no ponto" loading="lazy" />
+            <div class="flavor-body">
+              <span class="flavor-tag">Tradicional</span>
+              <h3>Calabresa &amp; Pepperoni</h3>
+              <p>Fatias selecionadas douradas no forno quente, cebola fatiada fina e azeitonas pretas.</p>
+            </div>
+          </article>
+
+          <article class="flavor-card">
+            <img src="img/pizza-margherita.jpg" alt="Pizza Margherita com manjericão fresco e mussarela" loading="lazy" />
+            <div class="flavor-body">
+              <span class="flavor-tag">Clássica Italiana</span>
+              <h3>Margherita Especial</h3>
+              <p>Molho de tomate artesanal, mussarela cremosa, rodelas de tomate e folhas de manjericão fresco.</p>
+            </div>
+          </article>
+
+          <article class="flavor-card">
+            <img src="img/pizza-forno.jpg" alt="Pizzas artesanais saindo do forno quente" loading="lazy" />
+            <div class="flavor-body">
+              <span class="flavor-tag">Especiais da Casa</span>
+              <h3>Frango c/ Catupiry &amp; Portuguesa</h3>
+              <p>Recheio generoso que satisfaz a família inteira — perfeitas para combinar meio a meio.</p>
+            </div>
+          </article>
+
+          <article class="flavor-card">
+            <img src="img/pizza-doce.jpg" alt="Pizza doce artesanal para fechar a noite" loading="lazy" />
+            <div class="flavor-body">
+              <span class="flavor-tag">Sobremesa</span>
+              <h3>Pizzas Doces (Broto &amp; Grande)</h3>
+              <p>Chocolate cremoso com morango, brigadeiro, prestígio ou banana com canela e leite condensado.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section local-section" id="local">
+      <div class="container local-card">
+        <div>
+          <p class="eyebrow">Pizzaria de Bairro na Vila Mariana</p>
+          <h2 class="section-title">Rua Santa Cruz, 1945 — São Paulo, SP</h2>
+          <p class="local-desc">Retirada rápida no balcão ou delivery quentinho na Vila Mariana, Chácara Klabin, Saúde e Vila Gumercindo.</p>
+        </div>
+        <div class="local-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Santa+Cruz+1945+Vila+Mariana+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Abrir no Google Maps
+          </a>
+          <a href="tel:+551150614779" class="btn btn-outline">
+            Ligar (11) 5061-4779
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Pizzaria Dona Bella</strong> · Rua Santa Cruz, 1945 — Vila Mariana, São Paulo - SP</p>
+      <p>© 2026 Pizzaria Dona Bella — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
